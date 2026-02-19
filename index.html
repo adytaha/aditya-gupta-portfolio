@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aditya Gupta | Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <nav>
+    <h2 class="logo">AG</h2>
+    <div class="menu-toggle" id="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero hidden-section">
+    <h1>Hi, I'm <span>Aditya Gupta</span></h1>
+    <h2><span id="typing"></span><span class="cursor">|</span></h2>
+    <div class="hero-btns">
+      <a href="#projects" class="btn">View My Work</a>
+      <a href="#" class="btn btn-outline"><i class="fas fa-download"></i> Download CV</a>
+    </div>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </section>
+
+  <section id="about" class="section hidden-section">
+    <h2>About Me</h2>
+    <p>
+      Diploma Computer Engineering student passionate about Web Development,
+      Networking, and building creative projects. Always eager to learn new technologies and build solutions that solve real-world problems.
+    </p>
+  </section>
+
+  <section id="skills" class="section hidden-section">
+    <h2>Skills</h2>
+    <div class="cards">
+      <div class="card"><i class="fab fa-html5"></i><br>HTML / CSS / JS</div>
+      <div class="card"><i class="fab fa-python"></i><br>Python</div>
+      <div class="card"><i class="fab fa-java"></i><br>Java</div>
+      <div class="card"><i class="fas fa-network-wired"></i><br>Cisco Networking</div>
+    </div>
+  </section>
+
+  <section id="projects" class="section hidden-section">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card project">
+        <h3>Expense Tracker</h3>
+        <p>Web-based multi-user expense tracker with data visualization charts.</p>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="card project">
+        <h3>10 Game Hub</h3>
+        <p>A collection of interactive vanilla JavaScript browser games.</p>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+      <div class="card project">
+        <h3>Color Guessing Game</h3>
+        <p>An RGB color logic challenge game built to test visual perception.</p>
+        <div class="project-links">
+          <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          <a href="#"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section hidden-section">
+    <h2>Contact Me</h2>
+    <p>Let's build something great together. Send me a message!</p>
+    <div class="contact-container">
+        <form action="https://formspree.io/f/mgolzbka" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <p>© 2026 Aditya Gupta | Built with ❤️</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
